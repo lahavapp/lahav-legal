@@ -48,7 +48,7 @@ on (Anthropic, Google Cloud, Polygon, Finnhub, Yahoo, Meta).
 
 ## Deleting your data
 
-Email **[your-email-here]** with the subject `delete my data` and the
+Email **lahavaiapp@gmail.com** with the subject `delete my data` and the
 phone number you used to talk to the bot. We will delete:
 
 - Your user profile
@@ -60,4 +60,4 @@ email is the deletion request channel.
 
 ## Contact
 
-Questions about this policy: **[your-email-here]**.
+Questions about this policy: **lahavaiapp@gmail.com**.

@@ -60,4 +60,4 @@ when. Continued use after a change means you accept the new version.
 
 ## Contact
 
-Questions about these terms: **[your-email-here]**.
+Questions about these terms: **lahavaiapp@gmail.com**.
